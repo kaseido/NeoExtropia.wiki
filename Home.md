@@ -1,1 +1,3 @@
-Welcome to the NeoExtropia wiki!
+# [People](https://github.com/kaseido/NeoExtropia/wiki/People)
+# Institutions
+# Places
