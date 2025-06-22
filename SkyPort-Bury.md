@@ -5,4 +5,4 @@ Don't think it's *safe.*
 
 ## [Ravenwood](https://github.com/kaseido/NeoExtropia/wiki/Ravenwood)
 
-## The Crimson Alcove
+## [The Crimson Alcove](https://github.com/kaseido/NeoExtropia/wiki/The-Crimson-Alcove)
