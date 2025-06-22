@@ -2,4 +2,4 @@
 # [People](https://github.com/kaseido/NeoExtropia/wiki/People)
 # [Places](https://github.com/kaseido/NeoExtropia/wiki/Places)
 # [Lore](https://github.com/kaseido/NeoExtropia/wiki/Lore)
-# Fiction
+# [Fiction](https://github.com/kaseido/NeoExtropia/wiki/Fiction)
