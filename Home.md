@@ -1,4 +1,5 @@
-# You've reached the wiki for NeoExtropia, a community in the virtual world of Second Life. 
+# You've reached the wiki for NeoExtropia, 
+a community in the virtual world of Second Life. 
 
 ![](https://github.com/kaseido/NeoExtropia/blob/main/its%20coming%20along_smaller.png)
 
