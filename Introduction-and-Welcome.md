@@ -20,7 +20,7 @@ NeoExtropia is a successor project to New Victoria Township, a Victorian/Steampu
 Grace and Kassi being who they are, the project rapidly expanded from 2/3 of a region to most of four, though two are low-prim, primarily water, regions. 
 
 ## Extropia
-[Extropia](https://secondlife.fandom.com/wiki/Independent_State_of_Extropia) was an early experiment in communal living and management in Second Life, and a home to artists, futurists, designers, identity explorers. It was the product of four partners: [Sophrosyne Stenvaag](https://sophrosyne-sl.livejournal.com/), Galatea Gynoid, Argent Bury, and Vidal Tripsa. 
+[Extropia](https://secondlife.fandom.com/wiki/Independent_State_of_Extropia) was an early experiment in communal living and management in Second Life, and a home to artists, futurists, designers, identity explorers. It was the product of four partners: [Sophrosyne Stenvaag](https://sophrosyne-sl.livejournal.com/), Galatea Gynoid, Argent Bury, and Vidal Tripsa, whose names are commemorated in venues around NeoExtropia.
 
 In the heyday of SL, it hosted events regularly drawing nearly 100 people, from dance parties to salons with [Hugo Award-winning science fiction writers](https://ideonexus.com/2008/04/21/david-brins-talk-in-extropia-second-life/), NASA scientists, [journalists](https://nwn.blogs.com/nwn/2008/04/speaking-about.html), and artists from around the world. 
 
