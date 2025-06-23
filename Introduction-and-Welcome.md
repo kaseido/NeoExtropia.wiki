@@ -10,7 +10,7 @@ This world is guided by three core ideas:
 
 NeoExtropia will be _**opening late summer 2025**_. It currently encompasses an aerial favela/Vegas, SkyPort Bury, and a shiny surface city with Tripsa Towers as its lively downtown and Port Gynoid as its community hub and residential suburb. There's more to come!
 
-We're a community with roleplay, _**not a roleplay sim**_. We've got great skylines, but we're not a photo/blogger destination. We're a place, a vibe, a home. Come on by for a latte at Cafe HELIUM or the little blue snack cubes at Cubii and see what we mean!
+We're a _**community**_ with roleplay, _**not a roleplay sim**_. We've got great skylines, but we're not a photo/blogger destination. We're a place, a vibe, a home. Come on by for a latte at Cafe HELIUM or the little blue snack cubes at Cubii and see what we mean!
 
 We don't do social media, but we've got active communities on [Flickr](https://www.flickr.com/groups/newvictoriatownship/) and [Discord](https://discord.gg/cSVsHjCT66). 
 
