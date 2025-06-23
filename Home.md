@@ -1,3 +1,5 @@
+You've reached the wiki for NeoExtropia, a community in the virtual world of Second Life. 
+
 # [Introduction and Welcome](https://github.com/kaseido/NeoExtropia/wiki/Introduction-and-Welcome)
 # [People](https://github.com/kaseido/NeoExtropia/wiki/People)
 # [Places](https://github.com/kaseido/NeoExtropia/wiki/Places)
