@@ -2,11 +2,11 @@ Welcome to NeoExtropia, a new science fiction-themed world built in [Second Life
 
 This world is guided by three core ideas:
 
-*Technology uplifts rather than oppresses;
+_***Technology uplifts rather than oppresses;**_
 
-*Identity is fluid, expansive, and celebrated;
+_***Identity is fluid, expansive, and celebrated;**_
 
-*Exploration—of space, self, and society."
+_***Exploration—of space, self, and society."**_
 
 ## Quick FAQ
 
