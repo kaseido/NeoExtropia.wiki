@@ -1,4 +1,4 @@
-Welcome to NeoExtropia, a new science fiction-themed world built by Grace and Kassi Aeon.
+Welcome to NeoExtropia, a new science fiction-themed world built in [Second Life](https://secondlife.com) by Grace and Kassi Aeon.
 
 This world is guided by three core ideas:
 
@@ -20,11 +20,11 @@ NeoExtropia is a successor project to New Victoria Township, a Victorian/Steampu
 Grace and Kassi being who they are, the project rapidly expanded from 2/3 of a region to most of four, though two are low-prim, primarily water, regions. 
 
 ## Extropia
-Extropia was an early experiment in communal living and management in Second Life, and a home to artists, futurists, designers, identity explorers. It was the product of four partners: Sophrosyne Stenvaag, Galatea Gynoid, Argent Bury, and Vidal Tripsa. 
+[Extropia](https://secondlife.fandom.com/wiki/Independent_State_of_Extropia) was an early experiment in communal living and management in Second Life, and a home to artists, futurists, designers, identity explorers. It was the product of four partners: [Sophrosyne Stenvaag](https://sophrosyne-sl.livejournal.com/), Galatea Gynoid, Argent Bury, and Vidal Tripsa. 
 
-In the heyday of SL, it hosted events regularly drawing nearly 100 people, from dance parties to salons with Hugo Award-winning science fiction writers, NASA scientists, and artists from around the world. 
+In the heyday of SL, it hosted events regularly drawing nearly 100 people, from dance parties to salons with [Hugo Award-winning science fiction writers](https://ideonexus.com/2008/04/21/david-brins-talk-in-extropia-second-life/), NASA scientists, [journalists](https://nwn.blogs.com/nwn/2008/04/speaking-about.html), and artists from around the world. 
 
-As the 2000's progressed, it became harder to sustain the vision of a shining, techno-optimistic future. Vidal's and Argent's RL-affiliates went on to successful and happy lives, shutting down their digital ghosts. Without Argent, Soph went into stasis. Galatea kept the place running on a smaller scale for a long time, but time took its toll, and Extropia became but a memory of a lost age, a beloved retrofuture.
+As the 2000's progressed, it became harder to sustain the vision of [a shining techno-optimistic future](https://www.flickr.com/groups/extropia/pool/). Vidal's and Argent's RL-affiliates went on to successful and happy lives, shutting down their digital ghosts. Without Argent, Soph went into stasis. Galatea kept the place running on a smaller scale for a long time, but time took its toll, and Extropia became but a memory of a lost age, a beloved retrofuture.
 
 ## NeoExtropia Isn't Extropia
 It's not 2007 anymore. Hope is harder and more desperately needed. We won't be bringing in this year's Hugo winners or hosting RL organizations. 
