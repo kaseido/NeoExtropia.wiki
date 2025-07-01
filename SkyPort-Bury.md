@@ -3,7 +3,7 @@
 Located 500 meters above sea level, SkyPort Bury is a hovering accumulation of apartments, restaurants, gaming establishments, nightclubs and more. 
 Don't think it's *safe.*
 
-## Ravenwood
+## Ravenwood District
 
 ### Club ARGENT
 
@@ -11,9 +11,9 @@ Don't think it's *safe.*
 
 ### [Ravenwood](https://github.com/kaseido/NeoExtropia/wiki/Ravenwood)
 
-## Gagarin
+## Gagarin District
 
-## Old Port 
+## Old Port District
 
 
 
