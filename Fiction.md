@@ -6,6 +6,8 @@
 
 ## Hannah Feaversham
 
+### [Hannah's Arrival](https://github.com/kaseido/NeoExtropia/wiki/Hannah's-Arrival)
+
 ## Jedburgh Dagger
 
 ## Vivienne Ravenwood
