@@ -7,4 +7,4 @@
 # [People](https://github.com/kaseido/NeoExtropia/wiki/People)
 # [Places](https://github.com/kaseido/NeoExtropia/wiki/Places)
 # [Lore](https://github.com/kaseido/NeoExtropia/wiki/Lore)
-# [Fiction](https://github.com/kaseido/NeoExtropia/wiki/Fiction)
+# [Creative Works](https://github.com/kaseido/NeoExtropia/wiki/Creative-Works)
