@@ -5,11 +5,11 @@ Don't think it's *safe.*
 
 ## Ravenwood
 
-## Club ARGENT
+3## Club ARGENT
 
-## [The Crimson Alcove](https://github.com/kaseido/NeoExtropia/wiki/The-Crimson-Alcove)
+### [The Crimson Alcove](https://github.com/kaseido/NeoExtropia/wiki/The-Crimson-Alcove)
 
-## [Ravenwood](https://github.com/kaseido/NeoExtropia/wiki/Ravenwood)
+### [Ravenwood](https://github.com/kaseido/NeoExtropia/wiki/Ravenwood)
 
 ## Gagarin
 
