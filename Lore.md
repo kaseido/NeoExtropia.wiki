@@ -1,6 +1,6 @@
 # Lore
 
-## [Onboarding](https://github.com/kaseido/NeoExtropia/wiki/Onboarding)
+## [NeoExtropia Arrival & Onboarding Protocol](https://github.com/kaseido/NeoExtropia/wiki/Onboarding)
 ### Overview
 The Arrival Protocol defines the shared in-world experience of all Rift travelers who enter NeoExtropia. Whether arriving from past lives, alternate timelines, or other worlds, all newcomers undergo a standardized intake and integration process. This establishes continuityand explains adaptation to the futuristic society of NeoExtropia.
 ***
