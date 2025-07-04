@@ -6,7 +6,7 @@
 
 ## Hannah Feaversham
 
-### [Hannah's Arrival](https://github.com/kaseido/NeoExtropia/wiki/Hannah's-Arrival)
+### [Hannah's Diary](https://github.com/kaseido/NeoExtropia/wiki/Hannah's-Diary)
 
 ## Jedburgh Dagger
 
