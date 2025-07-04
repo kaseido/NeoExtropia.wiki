@@ -16,5 +16,5 @@
 
 ## Cydonia Wren
 
-[Octavio 1](https://github.com/kaseido/NeoExtropia/wiki/Octavio-1)
+[Cydonia's Octavio](https://github.com/kaseido/NeoExtropia/wiki/Cydonia's-Octavio)
 
