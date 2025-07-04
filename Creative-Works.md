@@ -10,7 +10,7 @@
 
 ## Jedburgh Dagger
 
-### https://github.com/kaseido/NeoExtropia/wiki/%5BNeoX%5D-Journal
+### [[NeoX] Journal](https://github.com/kaseido/NeoExtropia/wiki/%5BNeoX%5D-Journal)
 
 ## Vivienne Ravenwood
 
