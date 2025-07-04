@@ -1,4 +1,5 @@
 Dear Diary:
+
 It has been a while since I had the chance, or the inclination, to write. Centuries, in fact, as it has turned out. 
 
 In the aftermath of Miss Frost’s murder I was hesitant to commit anything to writing, for fear of implicating myself and the other ladies of the town who sought retribution against her killers. That episode ended in the most Pyrrhic victory, since, I suppose, Pyrrhus’s: The Governor, Miss Frost’s treacherous brother, and their henchmen surely died in the explosion which destroyed the Dysart hotel, rather spectacularly. 
