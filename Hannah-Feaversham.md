@@ -14,4 +14,6 @@ However, well before that would be possible, she was present, if quite out of he
 
 Two people could not possibly be more different than the extremely shy, quiet, and nervous Hannah and her adjustment counselor, the dance club owner Cydonia Wren. Yet somehow the two took to each other instantly, and Hannah blossomed, readily shedding her bustled skirts for an assless armored minidress and declaring herself a cyber-catgirl. 
 
-As there seems to be little demand for an expert in ancient fashion, Hannah pursued another career, ordainment in the Church of the Elder Gods. She spends her afternoons at her favorite table in Kassi Aeon's Cafe HELIUM, and many a late night dancing in Cydonia's club, ARGENT. 
+As there seems to be little demand for an expert in ancient fashion, Hannah successfully pursued ordainment, and is now a priestess with a bent for conversion to the faith. She spends her afternoons at her favorite table in Kassi Aeon's Cafe HELIUM, and many a late night dancing in Cydonia's club, ARGENT. 
+
+She still keeps her [diary](https://github.com/kaseido/NeoExtropia/wiki/Hannah's-Diary).
