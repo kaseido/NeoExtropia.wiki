@@ -1,0 +1,1 @@
+[[NeoX] Journal 1 - Somewhen Else](https://jdagger.dreamwidth.org/25031.html)
