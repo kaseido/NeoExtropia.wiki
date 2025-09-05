@@ -1,8 +1,5 @@
 # Creative Works
 
-## Omalley Dakota
-
-### [The Crimson Alcove, Chapter One](https://www.deviantart.com/omalleydakota/journal/The-Crimson-Alcove-Chapter-One-1209868643)
 
 ## Hannah Feaversham
 
@@ -19,4 +16,9 @@
 ## Cydonia Wren
 
 ### [Cydonia's Octavio](https://github.com/kaseido/NeoExtropia/wiki/Cydonia's-Octavio)
+
+## Omalley Dakota
+
+### [The Crimson Alcove, Chapter One](https://www.deviantart.com/omalleydakota/journal/The-Crimson-Alcove-Chapter-One-1209868643)
+
 
