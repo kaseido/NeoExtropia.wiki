@@ -10,7 +10,7 @@ _***Exploration—of space, self, and society."**_
 
 ## Quick FAQ
 
-NeoExtropia will be _**opening late summer 2025**_. It currently encompasses an aerial favela/Vegas, SkyPort Bury, and a shiny surface city with Tripsa Towers as its lively downtown and Port Gynoid as its community hub and residential suburb. There's more to come!
+NeoExtropia opened in August 2025. It currently encompasses an aerial favela/Vegas -  SkyPort Bury -  and a shiny surface city with Tripsa Towers as its lively downtown and Port Gynoid as its community hub and residential suburb. There's more to come!
 
 We're a _**community**_ with roleplay, _**not a roleplay sim**_. We've got great skylines, but we're not a photo/blogger destination. We're a place, a vibe, a _**home.**_ Come on by for a latte at Cafe HELIUM or the little blue snack cubes at Cubii and see what we mean!
 
@@ -18,8 +18,6 @@ We don't do social media, but we've got active communities on [Flickr](https://w
 
 ## Origins
 NeoExtropia is a successor project to New Victoria Township, a Victorian/Steampunk community which ran in Second Life from August 2024 to April 2025. While NVT was wonderful, Grace and Kassi felt it was time to move on, and in particular to create a positive vision of the future in these challenging times. After remarkably little brainstorming, the concept of NeoExtropia came into being. 
-
-Grace and Kassi being who they are, the project rapidly expanded from 2/3 of a region to most of four, though two are low-prim, primarily water, regions. 
 
 ## Extropia
 [Extropia](https://secondlife.fandom.com/wiki/Independent_State_of_Extropia) was an early experiment in communal living and management in Second Life, and a home to artists, futurists, designers, identity explorers. It was the product of four partners: [Sophrosyne Stenvaag](https://sophrosyne-sl.livejournal.com/), Galatea Gynoid, Argent Bury, and Vidal Tripsa, whose names are commemorated in venues around NeoExtropia.
