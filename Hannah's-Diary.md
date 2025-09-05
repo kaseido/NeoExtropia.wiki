@@ -8,4 +8,5 @@
 
 [Hannah's New Diary 5](https://github.com/kaseido/NeoExtropia/wiki/Hannah's-New-Diary-5)
 
+[Audio Hannah's New Diary 1-5](https://www.youtube.com/watch?v=tlFz6o2smMo&t=348s)
 
