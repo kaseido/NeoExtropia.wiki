@@ -19,6 +19,8 @@ The Gagarin District is a residential complex of hotels and tenement buildings, 
 
 Still, it's a genuine community and neighborhood, with a strong sense of identity in contrast to Ravenwood's vice city and Old Port's spacer clannishness. 
 
+### The Continental Hotel 
+
 ## Old Port District
 
 Old Port has floated above NeoExtropia for ages, a waypoint for planetary and interplanetary trade and travel. The rise and fall of the neighboring monastery didn't affect it a bit, and to all appearances neither has the rise of Vivienne Ravenwood's empire next door. 
