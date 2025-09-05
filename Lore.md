@@ -1,5 +1,7 @@
 # Lore
 
+## The Rift
+
 ## The Delphian
 
 ## The Templar Institute
