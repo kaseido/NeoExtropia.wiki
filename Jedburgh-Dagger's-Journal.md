@@ -6,7 +6,7 @@
 
 [Journal 4 - Visitors](https://jdagger.dreamwidth.org/25782.html)
 
-[Journal 5 - Visitors](https://jdagger.dreamwidth.org/25881.html)
+[Journal 5 - Revelations and Opportunities](https://jdagger.dreamwidth.org/25881.html)
 
 [Journal 6 - Mornings](https://jdagger.dreamwidth.org/26182.html)
 
