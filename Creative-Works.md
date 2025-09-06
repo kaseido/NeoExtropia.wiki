@@ -19,7 +19,7 @@
 
 ## Omalley Dakota
 
-### [The Crimson Alcove, Chapter One](https://www.deviantart.com/omalleydakota/journal/The-Crimson-Alcove-Chapter-One-1209868643)
+### [Omalley Dakota's The Crimson Alcove](https://github.com/kaseido/NeoExtropia/wiki/Omalley-Dakota's-The-Crimson-Alcove)
 
 
 
