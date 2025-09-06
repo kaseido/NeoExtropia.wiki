@@ -6,7 +6,7 @@
 
 ## The Delphian
 
-## The Templar Institute
+## [The Templar Institute](https://github.com/kaseido/NeoExtropia/wiki/The-Templar-Institute)
 
 ## Vivienne's Empire 
 
