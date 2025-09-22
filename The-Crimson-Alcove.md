@@ -1,4 +1,4 @@
-Crimson Alcove
+# Crimson Alcove
 
 The Crimson Alcove is a cyber-brothel in Sky Port Bury, easily recognized by its neon signage and graffiti silhouettes glowing against the steel span. Equal parts bordello, lounge, and social hub, it caters to locals, travelers, and off-world crews seeking pleasure, anonymity, or a place to wait out the night.
 
