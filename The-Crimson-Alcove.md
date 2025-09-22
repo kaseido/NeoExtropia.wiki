@@ -4,7 +4,7 @@ The Crimson Alcove is a cyber-brothel in Sky Port Bury, easily recognized by its
 
 Inside, the Alcove’s décor mixes industrial plating with paisley walls, neon tubing, and holographic art. The first floor houses the reception desk, bar, and lounge, where visitors book rooms or linger over drinks. A broad stage dominates the center, alive with music, dancing, and pole performances under pulsing lights. The glow spills outward, drawing patrons deeper into the haze of neon and smoke.
 
-Upstairs, guests find gaming cabinets, casino tables, and private seating—an arcade-lounge atmosphere layered over the brothel’s carnal trade. Private rooms range from intimate dens to lavish suites, each fitted with distinct lighting and décor, from round beds against honeycomb backdrops to neon-ringed pods and futuristic toy shelves.
+Upstairs, guests find gaming cabinets and private seating—an arcade-lounge atmosphere layered over the brothel’s carnal trade. Private rooms range from intimate dens to lavish suites, each fitted with distinct lighting and décor, from round beds against honeycomb backdrops to neon-ringed pods and futuristic toy shelves.
 
 The rooftop terrace extends the experience into open space, complete with a pool, hot tubs, and cushioned platforms overlooking below. A glowing sign reminds patrons: Fear not the ghosts. Beware human fuckery.
 
